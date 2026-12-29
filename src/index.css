@@ -1,0 +1,58 @@
+@import '@fontsource/oswald/cyrillic-400.css';
+@import '@fontsource/oswald/cyrillic-500.css';
+@import '@fontsource/oswald/cyrillic-600.css';
+@import '@fontsource/oswald/cyrillic-700.css';
+@import '@fontsource/oswald/latin-400.css';
+@import '@fontsource/oswald/latin-500.css';
+@import '@fontsource/oswald/latin-600.css';
+@import '@fontsource/oswald/latin-700.css';
+@import '@fontsource/inter/cyrillic-400.css';
+@import '@fontsource/inter/cyrillic-500.css';
+@import '@fontsource/inter/cyrillic-600.css';
+@import '@fontsource/inter/latin-400.css';
+@import '@fontsource/inter/latin-500.css';
+@import '@fontsource/inter/latin-600.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-graphite-950 font-body text-slate-200 antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent/80 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-graphite-950;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-graphite-700;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-2xl border border-white/10 bg-white/[0.04] shadow-[0_8px_30px_rgb(0,0,0,0.35)] backdrop-blur-md;
+  }
+
+  .section-heading {
+    @apply font-heading text-3xl font-semibold uppercase tracking-[0.18em] text-white sm:text-4xl lg:text-5xl;
+  }
+
+  .section-kicker {
+    @apply font-heading text-xs font-medium uppercase tracking-[0.4em] text-ice sm:text-sm;
+  }
+}
